@@ -30,7 +30,7 @@ export const PROFILE_DATA = {
   fullName: "To'ychiyev Otabek",
   shortMonogram: 'TO',
   portrait: {
-    src: '/images/otabek-portrait.jpg',
+    src: `${import.meta.env.BASE_URL}images/otabek-portrait.jpg`,
     width: 360,
     height: 480,
     dataTestId: 'portrait-image',
