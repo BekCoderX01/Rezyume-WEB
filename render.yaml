@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: rezyume-web
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: OWNER_PIN
+        value: otabek2026
+      - key: SESSION_SECRET
+        generateValue: true
