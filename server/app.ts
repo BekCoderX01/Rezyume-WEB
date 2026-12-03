@@ -10,9 +10,10 @@ import express, {
 import type { AuthConfig } from './auth.ts';
 import { resolveAppPaths } from './paths.ts';
 import { createAuthRoutes } from './routes/authRoutes.ts';
+import { createContactRoutes, type ContactConfig } from './routes/contactRoutes.ts';
 import { createDocumentRoutes } from './routes/documentRoutes.ts';
 
-export interface AppConfig extends AuthConfig {
+export interface AppConfig extends AuthConfig, ContactConfig {
   privateAssetsDir?: string;
   clientDistDir?: string;
 }
@@ -45,6 +46,7 @@ export function createApp(config: AppConfig = {}): Express {
   });
 
   app.use('/api/auth', createAuthRoutes(config));
+  app.use('/api/contact', createContactRoutes(config));
   app.use('/api/documents', createDocumentRoutes({ ...config, privateAssetsDir }));
 
   app.use('/api', (_req, res) => {

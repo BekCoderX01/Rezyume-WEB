@@ -129,6 +129,33 @@ export interface SiteTranslations {
     readonly subtitle: string;
     readonly externalAction: string;
     readonly items: Record<ContactChannelId, ContactLabelCopy>;
+    readonly form: {
+      readonly title: string;
+      readonly subtitle: string;
+      readonly channelLabel: string;
+      readonly channels: {
+        readonly telegram: string;
+        readonly instagram: string;
+        readonly github: string;
+        readonly email: string;
+      };
+      readonly nameLabel: string;
+      readonly namePlaceholder: string;
+      readonly contactLabel: string;
+      readonly contactPlaceholder: string;
+      readonly messageLabel: string;
+      readonly messagePlaceholder: string;
+      readonly submitButton: string;
+      readonly submittingButton: string;
+      readonly errorRequired: string;
+      readonly errorNetwork: string;
+      readonly successBot: string;
+      readonly successDirect: string;
+      readonly openTelegramButton: string;
+      readonly openInstagramButton: string;
+      readonly openGithubButton: string;
+      readonly openEmailButton: string;
+    };
   };
   readonly ownerAuth: {
     readonly lockedBadge: string;
