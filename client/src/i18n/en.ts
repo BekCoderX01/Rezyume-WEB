@@ -3,7 +3,7 @@ import type { SiteTranslations } from './types.ts';
 
 export const en: SiteTranslations = {
   meta: {
-    title: "To'ychiyev Otabek — Personal 3D Portfolio",
+    title: 'otabektuychiyev.uz',
     description:
       "Personal 3D bilingual portfolio of To'ychiyev Otabek: Korean Support Teacher (TOPIK-4) and Fullstack Developer trainee (Najot Ta'lim FN3).",
   },
